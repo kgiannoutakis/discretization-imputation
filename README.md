@@ -86,38 +86,7 @@ Timing sessions are kept separate, use a different work directory for
 each new timing session.
 
 
-## Benchmark protocol
 
-- Dataset IDs, prepared matrix dimensions, matrix SHA-256 fingerprints and
-  experimental settings are specified in `design/experiment.json`.
-- Preparation retrieves predictor matrices, applies the numeric feature
-  and complete-case selection rules, and generates artificial missingness
-  using pyampute. The fully observed anchor feature is selected using
-  the number of distinct observed values.
-- The baseline experiment uses nominal missingness rates 5%, 10%, 30% and
-  50%, with seeds 42–46. The main discretization benchmark uses 10% and 50%,
-  with seeds 42–44. Matched timing and input-representation experiments use
-  seed 42. The mechanisms are MCAR, MAR and MNAR.
-- The main experiment uses nominal bin counts 2, 5, 10, 20 and 50. Uniform,
-  quantile and optimal scalar quantization (OSQ) operators are fitted to
-  observed entries. The Pre and Post pipelines share these operators.
-- The main centroid reconstruction uses the observed-entry mean in a
-  single-bin feature. Empty intervals use their midpoint. The
-  representative-selection experiment compares midpoint, centroid and
-  median reconstruction.
-- Standardization for imputation is fitted to the available estimator
-  inputs. Reconstruction is assessed only on deliberately withheld
-  entries, normalized by the complete reference feature standard
-  deviations. The complete reference matrix is not used to fit bins,
-  representatives or imputers.
-- Masks are common across compared configurations. The 720 main benchmark
-  mask checksums are recorded in `design/mask_hashes.json`, without the
-  masks themselves. All 40 prepared matrix fingerprints and available
-  reference mask fingerprints are checked by default. A mismatch stops the
-  experiment rather than silently accepting different data. An explicitly
-  non-identical reproduction may use
-  `prepare --allow-fingerprint-mismatch`; mismatches will be recorded in
-  the preparation manifest.
 
 ## Result analysis
 
