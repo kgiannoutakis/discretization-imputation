@@ -1,0 +1,267 @@
+{
+  "datasets": [
+    {
+      "data_sha": "2692f2d00f76bd753507cd16200bfebe9e6e7a03d3a54436a005608a5f259a22",
+      "dataset_id": 18,
+      "features": 5,
+      "rows": 2000
+    },
+    {
+      "data_sha": "b1008beb8d7d31dae13c99594387ed15484f6b17b131907d9d086d6bf80d0960",
+      "dataset_id": 29,
+      "features": 6,
+      "rows": 666
+    },
+    {
+      "data_sha": "666fd561c90c2408591a2b26fa132ddede40650bfc484ac9279fe1f68be78e21",
+      "dataset_id": 31,
+      "features": 3,
+      "rows": 1000
+    },
+    {
+      "data_sha": "93dbc253f1b3582744f6fde4230a78c5f20c472ede2fa2a778575d7321c0d20a",
+      "dataset_id": 32,
+      "features": 16,
+      "rows": 2500
+    },
+    {
+      "data_sha": "db6367d8ed67a9f06f9276bd075617c0240bd36838c34d7b921f6b21df60036c",
+      "dataset_id": 37,
+      "features": 8,
+      "rows": 768
+    },
+    {
+      "data_sha": "7b96f4c12fb476781c786b3b86583f277876c3c48052321518f5036bbcf85835",
+      "dataset_id": 38,
+      "features": 6,
+      "rows": 1832
+    },
+    {
+      "data_sha": "fb48932018685f7faebb1e01e31b03f4bdf01e5f264a4d514ae8444cdcc828d0",
+      "dataset_id": 44,
+      "features": 57,
+      "rows": 2500
+    },
+    {
+      "data_sha": "58280bb559506628655ae68c493688079f736a0f3142f8b526ee3983cae22030",
+      "dataset_id": 61,
+      "features": 4,
+      "rows": 150
+    },
+    {
+      "data_sha": "3846732c3e5e0babe89256726abafbd25be2742a46a87ff5960534f520dbd578",
+      "dataset_id": 151,
+      "features": 7,
+      "rows": 2500
+    },
+    {
+      "data_sha": "53e4b4d11d7a9dddf312bf5ad85a0bf2ff23abfe74246acc579254d530074a5e",
+      "dataset_id": 182,
+      "features": 36,
+      "rows": 2500
+    },
+    {
+      "data_sha": "8edcf3903afd97c64d51e0212eb10b213f7943da650574d1c055b836c5c35d37",
+      "dataset_id": 187,
+      "features": 13,
+      "rows": 178
+    },
+    {
+      "data_sha": "558c297133ed66a830e60323a2eb32102463af926dfb1f8d45150b5b60aa1175",
+      "dataset_id": 300,
+      "features": 100,
+      "rows": 2500
+    },
+    {
+      "data_sha": "1df26ef13407021bca3fc7238b08dfeaa27eb7ac45c4e6be5948d55fd826e2a1",
+      "dataset_id": 307,
+      "features": 10,
+      "rows": 990
+    },
+    {
+      "data_sha": "581baa6b4af1f258049f6fcac134c98b88ded530300f27c4b571893086dfd0e5",
+      "dataset_id": 458,
+      "features": 70,
+      "rows": 841
+    },
+    {
+      "data_sha": "14697a5d6cfa8ca3b08aec54fecc784e12203c578dcc15203f12b4c8d3e40026",
+      "dataset_id": 554,
+      "features": 100,
+      "rows": 2500
+    },
+    {
+      "data_sha": "b16aa2cd427099e3f51c183cd148994c5bc6237fac206606049b9bb9054adca9",
+      "dataset_id": 1053,
+      "features": 21,
+      "rows": 2499
+    },
+    {
+      "data_sha": "9fe8db1f25475fa98066063c735f191ae903b86b86f2fd7d31e62bf64212f95a",
+      "dataset_id": 1063,
+      "features": 21,
+      "rows": 522
+    },
+    {
+      "data_sha": "58f4abf1b2b1e4b7d172de787d3d0c7d10f7a492b591e66d37bba3413e359b1f",
+      "dataset_id": 1067,
+      "features": 21,
+      "rows": 2109
+    },
+    {
+      "data_sha": "6b811292405a5a297521dcfa398a6caa1bf8ca402351750bbd7c91618dd41a4a",
+      "dataset_id": 1068,
+      "features": 21,
+      "rows": 1109
+    },
+    {
+      "data_sha": "f153ac742c3ec415cb4b672731908d9902f67c831d45f74941bf8538d8621642",
+      "dataset_id": 1462,
+      "features": 4,
+      "rows": 1372
+    },
+    {
+      "data_sha": "8f42551fedc5efc3f53eeacf747cc789cad81d0d3c286364b4324192c897ba1d",
+      "dataset_id": 1464,
+      "features": 4,
+      "rows": 748
+    },
+    {
+      "data_sha": "9bd71cd31eaab2f84d103f5c20a18fb182de2572fec95a4e841dfe656941cb13",
+      "dataset_id": 1471,
+      "features": 14,
+      "rows": 2500
+    },
+    {
+      "data_sha": "a9bb00e638af213dd1d5b187f677d5b6f32363ca883a2b3ba35b4d124869d1c3",
+      "dataset_id": 1475,
+      "features": 51,
+      "rows": 2500
+    },
+    {
+      "data_sha": "9b45fa0c891f09936be9693fdd52d444c08a20621fdc1150dfc3f0e1e74cadfb",
+      "dataset_id": 1478,
+      "features": 100,
+      "rows": 2500
+    },
+    {
+      "data_sha": "6a474895add81341249e6de3d605c26efe083803dd091e40ad23d6d14b37a9e4",
+      "dataset_id": 1480,
+      "features": 9,
+      "rows": 583
+    },
+    {
+      "data_sha": "e3bca7e004905b6acc3d793c5f726637abdf9b692bbd8bab4eed38cd7d5e9509",
+      "dataset_id": 1485,
+      "features": 100,
+      "rows": 2500
+    },
+    {
+      "data_sha": "8b2551d3a6ce21c781b0679da76a4b17be7210900d4ae01db9f33b6a22aab722",
+      "dataset_id": 1486,
+      "features": 75,
+      "rows": 2500
+    },
+    {
+      "data_sha": "a658cb22b8be10181d347b52642919ad641ca7011f22bba3595a365e7db1b2f4",
+      "dataset_id": 1489,
+      "features": 5,
+      "rows": 2500
+    },
+    {
+      "data_sha": "9dc55ebeb3e72590ef5ca80cd1b4921e5d04611346669960f88b67684a63f4f3",
+      "dataset_id": 1494,
+      "features": 32,
+      "rows": 1055
+    },
+    {
+      "data_sha": "0bb8c73a1708c31906e44feb59c1c1800bba35daf667d70e479313220ab27a30",
+      "dataset_id": 1497,
+      "features": 24,
+      "rows": 2500
+    },
+    {
+      "data_sha": "ffe90e9c7ce24bf6c4f237882457abc46626ef7effafd216a3396c0a177583e3",
+      "dataset_id": 1510,
+      "features": 30,
+      "rows": 569
+    },
+    {
+      "data_sha": "a5bff76eb77194130e95b443515c35ec249019869225ecde28d67444fbb53b57",
+      "dataset_id": 1590,
+      "features": 6,
+      "rows": 2500
+    },
+    {
+      "data_sha": "f773e876b9f45ba11002efbe5137182df9aceaedce3efa160952caa911e89534",
+      "dataset_id": 4538,
+      "features": 32,
+      "rows": 2500
+    },
+    {
+      "data_sha": "b2fb9775f76bdbb7c166e4408cdbc00fef7d45831a432de5ac9c8012b1a5bd2f",
+      "dataset_id": 23517,
+      "features": 21,
+      "rows": 2500
+    },
+    {
+      "data_sha": "9b6bca3bad1acad752b30348224df09cbbb67659d4c7caee4dc4c8062658d5a9",
+      "dataset_id": 40499,
+      "features": 40,
+      "rows": 2500
+    },
+    {
+      "data_sha": "91b3a7b3ffa52448e1f03a28072c0386ed302d6037ca80cffc607dbb3000c01c",
+      "dataset_id": 40701,
+      "features": 16,
+      "rows": 2500
+    },
+    {
+      "data_sha": "131a04a25d2efc2a2158c6a3966ce30f3ea6620101f8dbcfef6367daed739277",
+      "dataset_id": 40966,
+      "features": 77,
+      "rows": 552
+    },
+    {
+      "data_sha": "1bd8acbe917e7a559383a4c58c65dc8150202a98c1e3ff1da79ab431ba67d087",
+      "dataset_id": 40982,
+      "features": 24,
+      "rows": 1941
+    },
+    {
+      "data_sha": "831eeafd9944f2eafd58affe0988998afc1f9c1823194f7d8dd161817e5cdf18",
+      "dataset_id": 42092,
+      "features": 13,
+      "rows": 2500
+    },
+    {
+      "data_sha": "4a15d2e878bd097d707985e6fc119e7bdb2ea70af7f830cc99d9473745ccc5ee",
+      "dataset_id": 42165,
+      "features": 28,
+      "rows": 1121
+    }
+  ],
+  "baseline_rates": [
+    0.05,
+    0.1,
+    0.3,
+    0.5
+  ],
+  "baseline_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "main_rates": [
+    0.1,
+    0.5
+  ],
+  "main_seeds": [
+    42,
+    43,
+    44
+  ],
+  "timing_seed": 42
+}

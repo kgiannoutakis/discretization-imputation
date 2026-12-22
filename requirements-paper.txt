@@ -1,0 +1,14 @@
+# Software versions reported in the manuscript.
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.7.2
+pyampute==0.0.3
+fancyimpute==0.7.0
+miceforest==6.0.5
+lightgbm==4.7.0
+liac-arff
+openml
+psutil
+threadpoolctl
+matplotlib
