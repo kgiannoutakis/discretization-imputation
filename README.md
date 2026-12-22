@@ -5,8 +5,7 @@ discretization before and after missing-value imputation on 40 OpenML
 datasets.
 
 The repository contains source code, experiment definitions and reference
-fingerprints only. It does not contain downloaded datasets, missingness masks,
-fitted models, generated results, preprint files or execution logs.
+fingerprints only. 
 
 ## Installation
 
@@ -29,10 +28,7 @@ python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ```
 
-The portable dependency set is not a guarantee of identical floating-point
-results. Package availability and compatibility depend on the platform and
-Python version. Use the reference fingerprints and the recorded environment
-to check the comparability of runs.
+
 
 ## Reproduce the experiments
 
@@ -82,14 +78,13 @@ This command evaluates the diagnostic configuration and its iteration-limit
 variants. The magnitude of extreme errors may vary across numerical
 environments.
 
-By default, generated files are written to the ignored `work/` directory.
+By default, generated files are written to the  `work/` directory.
 All commands accept `--work PATH` for alternative storage. Use the same
 directory throughout an experiment. Accuracy stages save checkpoints by
 condition and can resume when code, configuration and environment match.
-Timing sessions are kept separate; use a different work directory for
+Timing sessions are kept separate, use a different work directory for
 each new timing session.
-The option `--limit-conditions 1` is intended only for an integration smoke
-run; partial results cannot be used by the analysis command.
+
 
 ## Benchmark protocol
 
@@ -143,55 +138,5 @@ the analysis command, generate the two numerical figures:
 python -m imputation_benchmark.figures
 ```
 
-| Manuscript figure | Output in `work/figures/` |
-| --- | --- |
-| Figure 3: Sensitivity to the number of bins | `f03_granularity.pdf` |
-| Figure 4: Sensitivity to quantile boundary assignment | `f05_median_ties.pdf` |
 
-Both figures are also written as PNG images and CSV files containing the
-plotted values. The PDF filenames can be used directly in the LaTeX
-manuscript. Figures 1 and 2 are methodological diagrams defined in LaTeX
-and do not depend on the experimental results.
 
-## Repository layout
-
-```text
-imputation_benchmark/
-    kernels.py           Numerical and imputation routines
-    supplementary.py     Supplementary experiment kernels
-    descriptors.py       Observed-only feature descriptors
-    run.py               Preparation, orchestration, checkpoints
-    analyze.py           Descriptive tables, audits and timing summaries
-    figures.py           Numerical result plots
-design/
-    experiment.json     Dataset IDs and experimental settings
-    mask_hashes.json    Reference mask fingerprints
-tests/
-    test_benchmark.py   Small offline numerical/integration checks
-requirements.txt
-requirements-paper.txt
-README.md
-```
-
-## Numerical reproducibility
-
-The reference data and mask fingerprints provide an explicit comparability
-check. Use the software versions specified in the manuscript for the
-closest numerical agreement. SoftImpute can exhibit numerical variability,
-and quantile boundary assignments can be sensitive to floating-point rounding.
-KNN results can also vary when several candidates have equal distances.
-Ill-conditioned iterative regression estimates may be sensitive to the
-numerical environment.
-
-The OSQ dynamic program uses binary64 arithmetic explicitly to ensure
-consistent floating-point precision across platforms. Timing depends on
-hardware, operating system, library versions and measurement conditions.
-The offline tests exercise the numerical routines using small artificial
-matrices. Running all experiments requires the dependencies listed above
-and substantially more computation.
-
-## Citation
-
-If you use this code, please cite the associated manuscript, *Numerical
-Discretization in Missing-Value Imputation*. Publication details may be added
-once available.
