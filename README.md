@@ -88,7 +88,6 @@ comparisons. The results are in:
 - `pipeline_friedman.csv`
 - `pipeline_pairwise.csv`
 
-The remaining comparisons and dataset associations are descriptive.
 
 ## Figures
 
